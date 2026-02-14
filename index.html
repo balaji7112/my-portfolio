@@ -7,6 +7,8 @@
 
   <!-- Google Font -->
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
 
   <!-- CSS -->
   <link rel="stylesheet" href="style.css">
@@ -28,29 +30,45 @@
   <!-- HERO -->
  <!-- HERO SECTION -->
 <section class="hero-advanced" id="home">
+
+  <!-- Background Video -->
+  <video class="hero-video" src="hexagon.mp4" autoplay loop muted playsinline></video>
+  <div class="hero-overlay"></div>
+
   <div class="hero-container">
 
     <!-- LEFT CONTENT -->
     <div class="hero-text">
-      <span class="hero-badge">HELLO</span>
-      <h1>I'M <span>Balaji</span></h1>
+      <span class="hero-badge">HELLO 👋</span>
+
+      <h1>
+        I'm<span>Balaji</span><br>
+        <small>Frontend Developer</small>
+      </h1>
 
       <p class="hero-desc">
-        Passionate Frontend Developer dedicated to crafting
-        modern, responsive, and user-friendly web experiences.
-        I transform ideas into clean and interactive designs.
+        Passionate Frontend Developer crafting modern,
+        responsive, and interactive web experiences.
+        Turning ideas into beautiful interfaces.
       </p>
 
-      
+      <div class="hero-buttons">
+        <a href="#projects" class="btn primary">View Projects</a>
+        <a href="#contact" class="btn secondary">Let's talk</a>
+      </div>
     </div>
 
     <!-- RIGHT IMAGE -->
     <div class="hero-image">
-      <img src="b.png" alt="Balaji">
-      <div class="hero-circle">
-        <span>Explore More</span>
-      </div>
-    </div>
+  <div class="image-ring">
+    <img src="b.png" alt="Balaji">
+  </div>
+
+  <a href="#about" class="explore-btn">
+    <span>Explore More</span>
+  </a>
+</div>
+
 
   </div>
 </section>
@@ -86,43 +104,108 @@
     </div>
   </section>
 
-  <!-- SKILLS -->
-  <section class="skills" id="skills">
-    <h2 class="section-title">Skills</h2>
+ <!-- ================= SKILLS ================= -->
+<section class="skills" id="skills">
+  <div class="skills-container">
+    <h2 class="section-title">Skills & Expertise</h2>
 
-    <div class="skill-grid">
-      <div class="skill-card">HTML & CSS</div>
-      <div class="skill-card">JavaScript</div>
-      <div class="skill-card">Frontend Development</div>
-      <div class="skill-card">Python</div>
-      <div class="skill-card">SQL</div>
+    <div class="skills-grid">
+
+      <div class="skill-card">
+        <div class="skill-header">
+          <i class="devicon-html5-plain colored"></i>
+          <i class="devicon-css3-plain colored"></i>
+          <i class="devicon-javascript-plain colored"></i>
+        </div>
+        <h3>Frontend Development</h3>
+        <p>Building responsive and modern UI using HTML, CSS & JavaScript.</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-header">
+          <i class="devicon-python-plain colored"></i>
+        </div>
+        <h3>Python</h3>
+        <p>Automation, scripting and backend problem solving.</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-header">
+          <i class="devicon-mysql-plain colored"></i>
+        </div>
+        <h3>SQL</h3>
+        <p>Database design, data queries and optimization.</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-header">
+          <i class="devicon-microsoftsqlserver-plain colored"></i>
+          <i class="devicon-microsoft-plain colored"></i>
+        </div>
+        <h3>Microsoft Excel</h3>
+        <p>Advanced formulas, dashboards and data analysis.</p>
+      </div>
+
     </div>
-  </section>
+  </div>
+</section>
+
+
+
 
   <!-- PROJECTS -->
-  <section class="projects" id="projects">
-    <h2 class="section-title">Projects</h2>
+<section class="projects" id="projects">
+  <div class="container">
+    <h2 class="section-title">My Projects</h2>
+    <p class="section-subtitle">Some of my recent work</p>
 
     <div class="project-grid">
+
       <div class="project-card">
-        <img src="amazon-clone.jpg" alt="Amazon Clone">
-        <h3>Amazon Clone</h3>
-        <p>E-commerce UI with HTML, CSS & JS</p>
+        <div class="project-image">
+          <img src="amazon.png" alt="Amazon Clone">
+        </div>
+        <div class="project-content">
+          <h3>Amazon Clone</h3>
+          <p>E-commerce UI built with HTML, CSS & JavaScript</p>
+          <a href="https://your-amazon-clone-link.com" target="_blank" class="project-btn">
+            View Project →
+          </a>
+        </div>
       </div>
 
       <div class="project-card">
-        <img src="magma-dtt-clone.jpg" alt="Magma DTT Clone">
-        <h3>Magma DTT@ Clone</h3>
-        <p>Team project with responsive layout</p>
+        <div class="project-image">
+          <img src="magmaddt.png" alt="Magma DTT Clone">
+        </div>
+        
+        <div class="project-content">
+          <h3>Magma DTT Clone</h3>
+          <p>Team project with fully responsive layout</p>
+          <a href="https://balaji7112.github.io/MAGMA-website-clone/" target="_blank" class="project-btn">
+            View Project →
+          </a>
+        </div>
       </div>
 
       <div class="project-card">
-        <img src="too-good-coo-clone.jpg" alt="Too Good Co Clone">
-        <h3>Too Good Co Clone</h3>
-        <p>Animated modern website</p>
+        <div class="project-image">
+          <img src="toogood.png" alt="Too Good Co Clone">
+        </div>
+        <div class="project-content">
+          <h3>Too Good Co Clone</h3>
+          <p>Modern animated website with smooth UI</p>
+          <a href="https://balaji7112.github.io/youtube/"target="_blank" class="project-btn">
+            View Project →
+          </a>
+        </div>
       </div>
+
     </div>
-  </section>
+  </div>
+</section>
+
+
 
   <!-- CONTACT -->
   <section class="contact" id="contact">
@@ -141,6 +224,9 @@
   <footer>
     © 2026 Balaji | All Rights Reserved
   </footer>
+
+  
+    <script src="script.js"></script>
 
 </body>
 </html>
